@@ -1,0 +1,15 @@
+app:
+  eval:
+    enabled: ${EVAL_ENDPOINTS_ENABLED:false}
+  payment:
+    signature-required: true
+
+management:
+  endpoint:
+    health:
+      show-details: never
+
+logging:
+  level:
+    com.tomatolive: INFO
+    org.springframework.security: WARN
